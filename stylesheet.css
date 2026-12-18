@@ -96,6 +96,16 @@ h2 {
   font-size: 22px;
 }
 
+.news-table td {
+  vertical-align: top;
+}
+
+.news-table td:first-child {
+  width: 1%;
+  padding-right: 1em;
+  white-space: nowrap;
+}
+
 .papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 14px;
